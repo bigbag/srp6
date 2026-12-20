@@ -4,7 +4,7 @@
 [![pypi](https://img.shields.io/pypi/v/srp6.svg)](https://pypi.python.org/pypi/srp6)
 [![downloads](https://img.shields.io/pypi/dm/srp6.svg)](https://pypistats.org/packages/srp6)
 [![versions](https://img.shields.io/pypi/pyversions/srp6.svg)](https://github.com/bigbag/srp6)
-[![license](https://img.shields.io/github/license/bigbag/srp6.svg)](https://github.com/bigbag/srp6/blob/master/LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/bigbag/srp6/blob/main/LICENSE)
 
 A pure Python implementation of the Secure Remote Password protocol (SRP version 6a) with GSA mode support.
 
@@ -272,4 +272,4 @@ python examples/02_authentication.py
 
 ## License
 
-MIT License - see [LICENSE](LICENSE) for details.
+[MITNC-1.0](LICENSE). The [original MIT notice](LICENSE-MIT) applies to upstream material.

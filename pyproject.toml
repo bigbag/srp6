@@ -1,15 +1,15 @@
 [project]
 name = "srp6"
-version = "0.1.1"
+version = "0.1.2"
 description = "Pure Python SRP-6a client implementation with GSA mode support"
 readme = "README.md"
-license = "MIT"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE", "LICENSE-MIT"]
 requires-python = ">=3.10"
 authors = [{ name = "Pavel Liashkov", email = "pavel.liashkov@protonmail.com" }]
 keywords = ["srp", "srp6", "srp6a", "authentication", "cryptography", "secure-remote-password"]
 classifiers = [
     "Development Status :: 4 - Beta",
-    "License :: OSI Approved :: MIT License",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
